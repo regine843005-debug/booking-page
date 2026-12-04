@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="仕女小聚｜ESG 文化美學系列 - 預約一場真誠與優雅的交流，限額 8 名，歡迎閨蜜兩人同行報名">
-<title>食藝餐桌・五十而豐｜仕女小聚</title>
+<title>食藝餐桌・好食好事大集合｜喵老師50歲生日派對</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -1073,27 +1073,19 @@
 
   <div class="event-menu">
     <button type="button" class="event-toggle gold" id="btn-fifty" onclick="togglePanel('fifty')">
-      <span class="et-text">食藝餐桌・五十而豐<small>12/7 感恩餐會｜12/19 生日派對</small></span><span class="arrow">▼</span>
+      <span class="et-text">食藝餐桌・好食好事大集合<small>喵老師50歲生日派對｜12/19（六）12:00–15:30</small></span><span class="arrow">▼</span>
     </button>
   </div>
 
   <div class="event-panel" id="panel-fifty">
     <div class="fifty-grid">
       <div class="sq-item">
-        <button type="button" class="sq-card" onclick="openFiftyDetail('1207')" aria-label="12月7日 人生回顧暨感恩餐會">
-          <img src="fifty/card-1207.jpg" alt="12/7 人生回顧暨感恩餐會">
+        <button type="button" class="sq-card" onclick="openFiftyDetail('1219')" aria-label="12月19日 好食好事大集合 喵老師50歲生日派對">
+          <img src="fifty/card-1219.jpg?v=1205" alt="12/19 好食好事大集合">
           <span class="sq-coin">500 貓幣</span>
           <span class="sq-hint">點選看活動詳情</span>
         </button>
-        <div class="sq-cap"><b>12/7</b><br>食藝餐桌・感恩餐會</div>
-      </div>
-      <div class="sq-item">
-        <button type="button" class="sq-card" onclick="openFiftyDetail('1219')" aria-label="12月19日 50歲生日歡慶派對">
-          <img src="fifty/card-1219.jpg" alt="12/19 50歲生日歡慶派對">
-          <span class="sq-coin">500 貓幣</span>
-          <span class="sq-hint">點選看活動詳情</span>
-        </button>
-        <div class="sq-cap"><b>12/19</b><br>食藝餐桌・生日派對</div>
+        <div class="sq-cap"><b>12/19（六）</b><br>好食好事大集合・報名</div>
       </div>
       <div class="sq-item">
         <button type="button" class="sq-card" onclick="openFiftySponsor()" aria-label="贊助商與斗內">
@@ -1117,7 +1109,7 @@
     <!-- 贊助商與斗內 -->
     <div class="signup" id="fifty-sponsor" style="display:none; padding-top:22px;">
       <div class="signup-card">
-        <div class="signup-section-title">食藝餐桌・五十而豐｜贊助商與斗內</div>
+        <div class="signup-section-title">食藝餐桌・好食好事大集合｜贊助商與斗內</div>
         <p class="sv-intro">這張餐桌，是由好朋友們的專長、資源與心意一起完成的。<br>不論是品牌贊助，還是不能到場的你，都歡迎一起讓它更豐盛。</p>
         <div class="sd-tabs">
           <button type="button" class="sd-tab" id="sd-tab-sponsor" onclick="showSdTab('sponsor')">食材與相關物品贊助</button>
@@ -1189,24 +1181,23 @@
     <!-- 滿意度調查表 -->
     <div class="signup" id="fifty-survey" style="display:none; padding-top:22px;">
       <div class="signup-card">
-        <div class="signup-section-title">食藝餐桌・五十而豐｜參加者滿意度調查</div>
+        <div class="signup-section-title">食藝餐桌・好食好事大集合｜參加者滿意度調查</div>
         <p class="sv-intro">謝謝你來到這張餐桌！花 2 分鐘留下你的感受，送出後送你 <b>100 點貓幣</b>。<br><span class="sv-muted">評分為必填（2～5 顆星），文字題可自由填寫。</span></p>
 
         <div class="sv-block">
           <div class="sv-q">1. 參加場次 *</div>
           <div class="session-list">
-            <label class="session-opt"><input type="radio" name="sv-session" value="1207" onchange="renderSurveyDishes()"><span><b>12/7（一）</b>人生回顧暨感恩餐會</span></label>
-            <label class="session-opt"><input type="radio" name="sv-session" value="1219" onchange="renderSurveyDishes()"><span><b>12/19（六）</b>50 歲生日歡慶派對</span></label>
+            <label class="session-opt"><input type="radio" name="sv-session" value="1219" checked onchange="renderSurveyDishes()"><span><b>12/19（六）</b>好食好事大集合（喵老師50歲生日派對）</span></label>
           </div>
           <div class="field" style="margin-top:12px;"><label for="sv-name">姓名 *</label><input type="text" id="sv-name"></div>
           <div class="field" style="margin-bottom:0;"><label for="sv-phone">手機 *（請填報名時的號碼，100 點貓幣會存入此號碼的會員資料）</label><input type="tel" id="sv-phone" placeholder="09xxxxxxxx"></div>
         </div>
 
-        <div class="sv-section">今晚的五道菜</div>
+        <div class="sv-section">今天的五道菜</div>
         <div id="sv-dishes"><p class="sv-muted">請先選擇參加場次</p></div>
 
-        <div class="sv-section">今晚的體驗</div>
-        <div class="sv-block"><div class="sv-q">7. 高訂餐具導覽 *</div><div class="stars" data-k="tour"></div></div>
+        <div class="sv-section">今天的體驗</div>
+        <div class="sv-block"><div class="sv-q">7. 迎賓花茶與好食材小舖（贊助品牌體驗） *</div><div class="stars" data-k="tour"></div></div>
         <div class="sv-block"><div class="sv-q">8. 餐桌美學（佈置、氛圍） *</div><div class="stars" data-k="table"></div></div>
         <div class="sv-block"><div class="sv-q">9. 花藝禮籃製作 *</div><div class="stars" data-k="flower"></div></div>
         <div class="sv-block"><div class="sv-q">10. 場地與流程安排 *</div><div class="stars" data-k="venue"></div></div>
@@ -1252,7 +1243,7 @@
     <!-- 報名表（兩場共用），按「點我報名」後才顯示 -->
     <div class="signup" id="fifty-signup" style="display:none; padding-top:22px;">
       <div class="signup-card">
-        <div class="signup-section-title">食藝餐桌・五十而豐｜報名表</div>
+        <div class="signup-section-title">食藝餐桌・好食好事大集合｜報名表</div>
 
         <div class="field">
           <label>LINE 顯示名稱</label>
@@ -1260,12 +1251,10 @@
         </div>
 
         <div class="field">
-          <label>報名場次 *（可複選）</label>
+          <label>報名場次</label>
           <div class="session-list">
-            <label class="session-opt"><input type="checkbox" name="fifty-session" value="1207" onchange="updateFiftyTotal()">
-              <span><b>12/7（一）18:00–20:45</b><br>人生回顧暨感恩餐會｜約 $2,350／人</span></label>
-            <label class="session-opt"><input type="checkbox" name="fifty-session" value="1219" onchange="updateFiftyTotal()">
-              <span><b>12/19（六）12:00–15:30</b><br>50 歲生日歡慶派對｜約 $2,950／人</span></label>
+            <label class="session-opt"><input type="checkbox" name="fifty-session" value="1219" checked onclick="return false;">
+              <span><b>12/19（六）12:00–15:30</b><br>好食好事大集合（喵老師50歲生日派對）｜原價 $2,950／人</span></label>
           </div>
         </div>
 
@@ -1277,7 +1266,22 @@
             <option value="3">3 位</option>
             <option value="4">4 位</option>
           </select>
-          <div class="field-hint">※ 一次最多報名四位，超過請洽 LINE 官方帳號 @413vjwfv。</div>
+          <div class="field-hint">※ 一次最多報名四位（大人），超過請洽 LINE 官方帳號 @413vjwfv。</div>
+        </div>
+
+        <div class="field">
+          <label for="fifty-kids">同行兒童（7–12 歲）</label>
+          <select id="fifty-kids" onchange="updateFiftyTotal()">
+            <option value="0">沒有</option><option value="1">1 位</option><option value="2">2 位</option><option value="3">3 位</option><option value="4">4 位</option>
+          </select>
+          <div class="field-hint">※ 每位 $300，旁加座位，含第五道菜、蛋糕、飲品。</div>
+        </div>
+        <div class="field">
+          <label for="fifty-smallkids">同行兒童（7 歲以下）</label>
+          <select id="fifty-smallkids" onchange="updateFiftyTotal()">
+            <option value="0">沒有</option><option value="1">1 位</option><option value="2">2 位</option><option value="3">3 位</option><option value="4">4 位</option>
+          </select>
+          <div class="field-hint">※ 免費，不佔位、不含餐。</div>
         </div>
 
         <div class="signup-section-title" style="margin-top:20px;">主報名者資料</div>
@@ -1334,18 +1338,18 @@
         </div>
 
         <div class="privacy-box">
-          本單位（好放心飲食行銷有限公司）依個人資料保護法蒐集、處理及利用您所提供之個人資料（姓名、手機、Email、身分證字號、出生年月日），僅用於「食藝餐桌・五十而豐」活動之聯繫、報名確認、以本公司名義為所有來賓投保平安險，以及會員貓幣累積，不會提供給第三方或用於其他用途。
+          本單位（好放心飲食行銷有限公司）依個人資料保護法蒐集、處理及利用您所提供之個人資料（姓名、手機、Email、身分證字號、出生年月日），僅用於「食藝餐桌・好食好事大集合」活動之聯繫、報名確認、以本公司名義為所有來賓投保平安險，以及會員貓幣累積，不會提供給第三方或用於其他用途。
         </div>
         <label class="agree-line"><input type="checkbox" id="fifty-privacy"> 我已閱讀並同意上述個人資料保護聲明 *</label>
 
 
-        <div class="fifty-total" id="fifty-total-box">請先勾選報名場次</div>
+        <div class="fifty-total" id="fifty-total-box">報名費用計算中…</div>
 
         <button type="button" class="signup-btn" onclick="openFiftyCheckout()">前往確認金額</button>
       </div>
     </div>
 
-    <button type="button" class="panel-close" onclick="togglePanel('fifty')">▲ 收起五十而豐</button>
+    <button type="button" class="panel-close" onclick="togglePanel('fifty')">▲ 收起好食好事大集合</button>
   </div><!-- /panel-fifty -->
 
   <!-- 五十而豐：活動詳情彈窗（海報＋說明卡片＋點我報名） -->
@@ -1353,94 +1357,37 @@
     <div class="checkout-card fifty-detail-card">
       <button type="button" class="modal-x" onclick="closeModal('fifty-detail-modal')" aria-label="關閉">×</button>
 
-      <div class="fifty-detail" id="fifty-detail-1207">
-        <img class="detail-poster" src="fifty/poster-1207.jpg" alt="12/7 人生回顧暨感恩餐會 海報">
-        <div class="info-card">
-          <div class="info-eyebrow">食藝餐桌・五十而豐</div>
-          <h4>人生回顧暨感恩餐會</h4>
-          <div class="info-sub">五十歲，回望來路，把幸福端上餐桌。</div>
-          <div class="info-sec">
-            <div class="info-h">活動資訊</div>
-            <div class="info-big">12月7日（一）18:00–20:45</div>
-            <p><b>地點</b>｜WAGA 最美餐具公司<br><b>地址</b>｜台北市信義區松德路65號12樓</p>
-          </div>
-          <div class="info-sec">
-            <div class="info-h">活動費用</div>
-            <p>以 20 人計，均攤活動費用約 <span class="info-price">$2,350／人</span></p>
-            <p><b class="fifty-accent">早鳥優惠</b>｜12月7日前一人報名兩場（12/7＋12/19，分兩次報名也算），兩場都享 <b class="fifty-accent">9折</b>（兩人同行優惠僅適用 12/19 場）。<span class="info-muted">若之後取消其中一場，就不再享 9 折。</span></p>
-            <p><b class="fifty-accent">貓幣折抵</b>｜iDream廚房會員可用 <b class="fifty-accent">1000貓幣</b> 折抵 <b class="fifty-accent">$100</b>，每筆報名最多折抵 <b class="fifty-accent">$200</b>，可與早鳥優惠併用（使用之前累積的貓幣，確認金額時可選擇折抵 $100、$200 或不折抵）。</p>
-            <p>🐾 完成匯款後，每人可得 <b>500 點貓幣</b>（活動後填滿意度調查再送 100 點）</p>
-            <p>其中包含<b>花藝禮籃課程 $950</b>，可帶回一份精美作品，課程費不另計。</p>
-            <p class="info-gold">把餐桌上的美好，化成一份可以帶回家的心意。</p>
-          </div>
-          <div class="info-sec">
-            <div class="info-h">當晚體驗</div>
-            <p><b>餐具導覽</b>｜走進 WAGA 展示空間，感受高訂餐具與餐桌搭配的美學。</p>
-            <p><b>料理饗宴</b>｜獲獎廚師夥伴<b>親自掌廚</b>，端出五道式永續料理，分享食材故事與創作巧思。</p>
-            <p><b>花藝手作</b>｜由惟一老師帶領，將當季食材變成花材，完成自己的花藝禮籃。</p>
-          </div>
-          <div class="info-sec">
-            <div class="info-h">全程影像紀錄</div>
-            <p>邀請來自宜蘭的攝影團隊同學們<b>全程錄影</b>，留下料理、手作與好友相聚的美好紀錄。</p>
-          </div>
-        </div>
-        <div class="info-card">
-          <div class="info-eyebrow">食藝餐桌・五十而豐</div>
-          <h4>穿搭邀請與餐會的起心動念</h4>
-          <div class="info-sub">讓美好的相遇，繼續發生。</div>
-          <div class="info-sec">
-            <div class="info-h">Dress code｜奶油白 × 大地色</div>
-            <p class="info-muted">詳細穿搭建議會在報名完成後寄給你。</p>
-          </div>
-          <div class="info-sec">
-            <div class="info-h">這場餐會的起心動念</div>
-            <p><b>五十歲，是回望，也是分享。</b></p>
-            <p>參加 SOGO 永續料理競賽後，我想讓永續從料理走進日常。這次與 WAGA 執行長嘉嘉、花藝老師惟一共同設計，邀請獲獎廚師夥伴親自掌廚。誠摯邀你入席，把一路走來的感謝，化成一席豐盛。</p>
-          </div>
-        </div>
-      </div>
-
       <div class="fifty-detail" id="fifty-detail-1219">
-        <img class="detail-poster" src="fifty/poster-1219.jpg" alt="12/19 50歲生日歡慶派對 海報">
+        <img class="detail-poster" src="fifty/poster-1219.jpg?v=1205" alt="食藝餐桌・好食好事大集合 海報">
+        <img class="detail-poster" style="margin-top:10px;border-radius:8px;" src="fifty/card1-1219.jpg?v=1205" alt="卡片1 活動資訊與費用">
+        <img class="detail-poster" style="margin-top:10px;border-radius:8px;" src="fifty/card2-1219.jpg?v=1205" alt="卡片2 派對菜單">
+        <img class="detail-poster" style="margin-top:10px;border-radius:8px;" src="fifty/card3-1219.jpg?v=1205" alt="卡片3 穿搭邀請">
         <div class="info-card">
-          <div class="info-eyebrow">食藝餐桌・五十而豐</div>
-          <h4>50 歲生日歡慶派對</h4>
-          <div class="info-sub">五十而豐，讓美好繼續發生。</div>
+          <div class="info-eyebrow">食藝餐桌・好食好事大集合</div>
+          <h4>喵老師50歲生日派對</h4>
+          <div class="info-sub">比尾牙更澎湃的餐點，超過 $1,500 的禮物！</div>
           <div class="info-sec">
             <div class="info-h">活動資訊</div>
-            <div class="info-big">12月19日（六）12:00–15:30 <span class="fifty-new-tag">最新版</span></div>
+            <div class="info-big">12月19日（六）12:00–15:30</div>
             <p><b>地點</b>｜WAGA 最美餐具公司<br><b>地址</b>｜台北市信義區松德路65號12樓</p>
+            <p><b>報名截止</b>｜12/16（三）晚上</p>
           </div>
           <div class="info-sec">
-            <div class="info-h">活動費用</div>
-            <p>以 22 人計，均攤活動費用約 <span class="info-price">$2,950／人</span></p>
-            <p><b class="fifty-accent">早鳥優惠</b>｜12月7日前報名，12/19 場 2人同行享 <b class="fifty-accent">9折</b>；一人報名2場（分兩次報名也算），同樣享 <b class="fifty-accent">9折</b>。<span class="info-muted">若之後取消其中一場，或同行者有人退費，就不再享 9 折。</span></p>
-            <p><b class="fifty-accent">貓幣折抵</b>｜本次餐會開放貓幣折抵，iDream廚房會員可用 <b class="fifty-accent">1000貓幣</b> 折抵 <b class="fifty-accent">$100</b>，每筆報名最多折抵 <b class="fifty-accent">$200</b>，可與早鳥優惠併用（使用之前累積的貓幣，確認金額時可選擇折抵 $100、$200 或不折抵）。</p>
+            <div class="info-h">活動費用｜早鳥優惠即日起適用</div>
+            <p>原價 <span class="info-price">$2,950／人</span>（含花藝禮籃課程）</p>
+            <p><b class="fifty-accent">單人報名 95 折</b>｜每人 $2,800</p>
+            <p><b class="fifty-accent">2 人同行 9 折</b>｜每人 $2,655</p>
+            <p><b class="fifty-accent">3 人同行第 3 人半價</b>｜3 人共 $7,375</p>
+            <p><b>7–12 歲兒童 $300</b>｜旁加座位，含第五道菜、蛋糕、飲品；7 歲以下免費（不佔位、不含餐）</p>
+            <p class="info-muted">優惠擇一，報名時系統自動套用最划算的方案。</p>
+            <p><b class="fifty-accent">貓幣折抵</b>｜iDream廚房會員可用 <b class="fifty-accent">1000貓幣</b> 折抵 <b class="fifty-accent">$100</b>，每筆報名最多折抵 <b class="fifty-accent">$200</b>（確認金額時選擇）。</p>
             <p>🐾 完成匯款後，每人可得 <b>500 點貓幣</b>（活動後填滿意度調查再送 100 點）</p>
-            <p>其中包含<b>花藝禮籃課程 $950</b>，可帶回一份精美作品，課程費不另計。</p>
-            <p><b>抽獎人人有獎</b>｜有紅酒、現金500元等禮品，<b>肯定值回票價！</b></p>
-            <p class="info-gold">不一定要帶禮物來，但可以帶禮物回去！</p>
           </div>
           <div class="info-sec">
-            <div class="info-h">當天安排</div>
-            <p><b>餐會</b>｜料理競賽獲獎餐點首次登場，秘密客廚師現身。</p>
-            <p><b>手作</b>｜體驗「把食材變成花材」，完成自己的花藝禮籃作品。</p>
-            <p><b>下半場</b>｜美式卡拉OK × 雞尾酒派對，還有京珠姐與部落好酒。</p>
-            <p class="info-muted">歡迎帶堅果、鹹餅乾、洋芋片或紅酒分享，非必要準備。</p>
-          </div>
-        </div>
-        <div class="info-card">
-          <div class="info-eyebrow">食藝餐桌・五十而豐</div>
-          <h4>穿搭邀請與相聚心意</h4>
-          <div class="info-sub">讓美好的相遇，繼續發生。</div>
-          <div class="info-sec">
-            <div class="info-h">Dress code｜奶油白 × 大地色</div>
-            <p class="info-muted">詳細穿搭建議會在報名完成後寄給你。</p>
-          </div>
-          <div class="info-sec">
-            <div class="info-h">活動說明</div>
-            <p><b>今年的生日，對我來說特別有意義。</b></p>
-            <p>獲獎廚師、資深花藝老師、最美餐具執行長，還有貓公部落的京珠姐，一起成就這場餐會，宜蘭攝影團隊同學也會到場錄影。期待和你一起入席，為更豐盛的下半場舉杯。</p>
+            <div class="info-h">報名就送〈喵老師50生日禮盒〉</div>
+            <p>姚家老火慢淬 × 芸彰牧場：超濃厚雞白湯、金華火腿老母雞湯、日式超濃郁咖哩、雪藏豬</p>
+            <p><b>現場抽獎</b>｜精選紅酒・牛排・橄欖油・義大利好物，品項持續增加中！</p>
+            <p class="info-gold">集結 6 家以上好食品牌，部落音樂饗宴 × 部落美酒</p>
           </div>
         </div>
       </div>
@@ -1475,7 +1422,7 @@
         帳號：164101300006
       </div>
       <div class="policy-box">
-        • 活動費用為依人數<b>均攤的約略金額</b>。<br>
+        • 金額已依早鳥優惠（優惠擇一）計算，報名就送〈喵老師50生日禮盒〉。報名截止：12/16（三）晚上。<br>
         • 請先按下方「確認送出報名」，再匯款，匯款後請在 LINE 官方帳號（@413vjwfv）告知姓名與帳號末四碼。<br>
         • 確認收到匯款後，每位參加者每場可得 <b>500 點貓幣</b>，依各自填寫的手機號碼存入會員資料。
       </div>
@@ -1496,7 +1443,7 @@
   </div>
 
   <footer>
-    © 食藝餐桌・五十而豐｜ESG 文化美學系列・仕女小聚。All Rights Reserved.
+    © 食藝餐桌・好食好事大集合｜ESG 文化美學系列・仕女小聚。All Rights Reserved.
   </footer>
 
 </div>
@@ -1908,14 +1855,13 @@
   const FIFTY_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbx8HNbrgdH4EZvJaRGHC91FQ556INMQv7v2aR40u3EWEjPM67PjV09O-ewrbGMNj5KMBw/exec'; // 「食藝餐桌五十而豐後台」部署後的網址
   const FIFTY_EVENT_ID = 'fifty50';
   const FIFTY_SESSIONS = {
-    '1207': { label: '12/7（一）18:00–20:45 人生回顧暨感恩餐會', price: 2350 },
-    '1219': { label: '12/19（六）12:00–15:30 50歲生日歡慶派對', price: 2950 },
+    '1219': { label: '12/19（六）12:00–15:30 好食好事大集合（喵老師50歲生日派對）', price: 2950 },
   };
   const FIFTY_POINTS_PER_SESSION = 500;
 
   function closeModal(id) { document.getElementById(id).classList.remove('active'); }
 
-  let fiftyCurrent = '1207';
+  let fiftyCurrent = '1219';
   function openFiftyDetail(key) {
     fiftyCurrent = key;
     document.querySelectorAll('.fifty-detail').forEach(function (d) { d.classList.remove('show'); });
@@ -1987,29 +1933,40 @@
     return Array.from(document.querySelectorAll('input[name="fifty-session"]:checked')).map(function (b) { return b.value; });
   }
 
-  // 早鳥：12/7 00:00（台北時間）前報名，「一人報 2 場（含分兩次報名）」→ 9 折；「2 人以上同行」只限 12/19
-  // 貓幣：用之前累積的貓幣，1000 點折 $100，每筆最多 $200，可併用；按「前往確認金額」時由後台試算
-  const FIFTY_EARLY_DEADLINE = new Date('2026-12-07T00:00:00+08:00').getTime();
-  let fiftyQuote = null;   // 後台試算結果
+  // 早鳥（即日起，優惠擇一、自動取最划算）：單人 95 折 $2,800｜2 人以上同行 9 折每人 $2,655｜3 人同行第 3 人半價
+  // 7–12 歲兒童 $300；7 歲以下免費；報名截止 12/16（三）晚上；貓幣折抵在「確認金額」時選擇
+  const FIFTY_REG_DEADLINE = new Date('2026-12-17T00:00:00+08:00').getTime();
+  const FIFTY_KID_PRICE = 300;
+  let fiftyQuote = null;   // 後台試算結果（剩餘貓幣）
   let fiftyCoinChoice = 0; // 0／1000／2000
+  function fiftyGroupPrice(n) {
+    const b = 2950, opts = [];
+    if (n === 1) opts.push({ total: 2800, reason: '單人早鳥 95 折' });
+    if (n >= 2) opts.push({ total: 2655 * n, reason: n + ' 人同行 9 折' });
+    if (n >= 3) opts.push({ total: b * n - Math.round(b / 2) * Math.floor(n / 3), reason: '3 人同行第 3 人半價' });
+    opts.sort(function (x, y) { return x.total - y.total; });
+    return opts[0];
+  }
   function calcFifty() {
     const sessions = getFiftySessions();
     const count = Number(document.getElementById('fifty-count').value);
-    const perPerson = sessions.reduce(function (s, k) { return s + FIFTY_SESSIONS[k].price; }, 0);
-    const subtotal = perPerson * count;
-    const localEarly = sessions.length > 0 && Date.now() < FIFTY_EARLY_DEADLINE && (sessions.length >= 2 || (count >= 2 && sessions[0] === '1219'));
-    const q = fiftyQuote;
-    const early = q ? q.early : localEarly;
-    const earlyDiscount = q ? q.earlyDiscount : (localEarly ? subtotal - Math.round(subtotal * 0.9) : 0);
-    const coinsUsed = q ? fiftyCoinChoice : 0;
+    const kids = Number(document.getElementById('fifty-kids').value || 0);
+    const smallKids = Number(document.getElementById('fifty-smallkids').value || 0);
+    const adultFull = 2950 * count;
+    const g = fiftyGroupPrice(count);
+    const earlyDiscount = adultFull - g.total;
+    const subtotal = adultFull + kids * FIFTY_KID_PRICE;
+    const coinsUsed = fiftyQuote ? fiftyCoinChoice : 0;
     const coinDiscount = coinsUsed / 10;
-    return { sessions: sessions, count: count, subtotal: subtotal, early: early, earlyReason: q ? q.earlyReason : '',
-      earlyDiscount: earlyDiscount, coinsUsed: coinsUsed, coinDiscount: coinDiscount,
+    return { sessions: sessions, count: count, kids: kids, smallKids: smallKids, subtotal: subtotal,
+      early: earlyDiscount > 0, earlyReason: g.reason, earlyDiscount: earlyDiscount,
+      coinsUsed: coinsUsed, coinDiscount: coinDiscount,
       total: Math.max(0, subtotal - earlyDiscount - coinDiscount), points: FIFTY_POINTS_PER_SESSION * sessions.length };
   }
   function fiftyPriceLines(c) {
-    let h = '原價 $' + c.subtotal.toLocaleString();
-    if (c.early) h += '<br>早鳥 9 折' + (c.earlyReason ? '（' + c.earlyReason + '）' : '') + '　－$' + c.earlyDiscount.toLocaleString();
+    let h = '原價 $' + c.subtotal.toLocaleString() + '（大人 ' + c.count + ' 位 × $2,950' + (c.kids ? '＋7–12 歲兒童 ' + c.kids + ' 位 × $300' : '') + '）';
+    if (c.smallKids) h += '<br>7 歲以下兒童 ' + c.smallKids + ' 位（免費，不佔位、不含餐）';
+    if (c.early) h += '<br>早鳥優惠（' + c.earlyReason + '）　－$' + c.earlyDiscount.toLocaleString();
     if (c.coinDiscount) h += '<br>貓幣折抵（' + c.coinsUsed + ' 點）　－$' + c.coinDiscount.toLocaleString();
     return h;
   }
@@ -2018,12 +1975,11 @@
     fiftyQuote = null;
     const c = calcFifty();
     const box = document.getElementById('fifty-total-box');
-    if (!c.sessions.length) { box.innerHTML = '請先勾選報名場次'; return; }
-    const hint = (!c.early && Date.now() < FIFTY_EARLY_DEADLINE) ? '<br><span style="font-size:13px;color:#B24A2E;">12/7 前報名：一人報 2 場（分兩次報名也算）享 9 折；12/19 兩人同行也享 9 折</span>' : '';
-    box.innerHTML = c.sessions.length + ' 場 × ' + c.count + ' 位<br>' + fiftyPriceLines(c) +
-      '<br>預估金額 <b>$' + c.total.toLocaleString() + '</b>' + hint +
-      '<br><span style="font-size:13px;">貓幣折抵可在下一步「確認金額」時選擇</span><br>' +
-      '每位參加者可得貓幣 ' + c.points + ' 點（匯款確認後發放）';
+    if (Date.now() >= FIFTY_REG_DEADLINE) { box.innerHTML = '報名已於 12/16（三）晚上截止，謝謝大家的支持！'; return; }
+    box.innerHTML = '大人 ' + c.count + ' 位' + (c.kids || c.smallKids ? '・兒童 ' + (c.kids + c.smallKids) + ' 位' : '') + '<br>' + fiftyPriceLines(c) +
+      '<br>預估金額 <b>$' + c.total.toLocaleString() + '</b>' +
+      '<br><span style="font-size:13px;">報名就送〈喵老師50生日禮盒〉；貓幣折抵可在下一步「確認金額」時選擇</span><br>' +
+      '每位大人可得貓幣 ' + c.points + ' 點（匯款確認後發放）';
   }
 
   function renderFiftyPay() {
@@ -2033,7 +1989,7 @@
     const note = document.getElementById('fifty-early-note');
     if (c.early) {
       note.style.display = 'block';
-      note.innerHTML = '<b>【早鳥 9 折提醒】</b><br>本次 9 折的條件是「' + c.earlyReason + '」。如果之後<b>取消其中一場</b>，或<b>同行者中有人退費</b>，就不再符合 9 折，折扣會在退費時扣回（或需補足差額）。';
+      note.innerHTML = '<b>【早鳥優惠提醒】</b><br>本次套用「' + c.earlyReason + '」（優惠擇一）。如果之後<b>同行者中有人退費</b>，優惠會依剩下的人數重新計算，差額會在退費時扣回（或需補足差額）。';
     } else note.style.display = 'none';
   }
   function pickFiftyCoin(v) { fiftyCoinChoice = v; renderFiftyPay(); }
@@ -2052,6 +2008,7 @@
   }
   function validateFifty() {
     const c = calcFifty();
+    if (Date.now() >= FIFTY_REG_DEADLINE) return '報名已於 12/16（三）晚上截止，如需協助請洽 LINE 官方帳號 @413vjwfv';
     if (!c.sessions.length) return '請勾選報名場次';
     const name = document.getElementById('fifty-name').value.trim();
     const phone = document.getElementById('fifty-phone').value.trim();
@@ -2084,6 +2041,8 @@
     try {
       const res = await fetch(FIFTY_WEBAPP_URL, { method: 'POST', body: JSON.stringify({
         action: 'fiftyQuote', sessions: sessions,
+        kids: Number(document.getElementById('fifty-kids').value || 0),
+        smallKids: Number(document.getElementById('fifty-smallkids').value || 0),
         name: document.getElementById('fifty-name').value.trim(),
         phone: document.getElementById('fifty-phone').value.replace(/[-\s]/g, ''),
         email: document.getElementById('fifty-email').value.trim(),
@@ -2100,9 +2059,10 @@
     const c = calcFifty();
     document.getElementById('fifty-summary').innerHTML =
       '<div><b>報名場次：</b><br>' + c.sessions.map(function (k) { return '・' + FIFTY_SESSIONS[k].label; }).join('<br>') + '</div>' +
-      '<div><b>報名人數：</b>' + c.count + ' 位</div>' +
+      '<div><b>報名人數：</b>大人 ' + c.count + ' 位' + (c.kids ? '、7–12 歲兒童 ' + c.kids + ' 位' : '') + (c.smallKids ? '、7 歲以下兒童 ' + c.smallKids + ' 位' : '') + '</div>' +
+      '<div><b>報名禮：</b>〈喵老師50生日禮盒〉</div>' +
       (document.getElementById('fifty-referrer').value.trim() ? '<div><b>推薦人：</b>' + document.getElementById('fifty-referrer').value.trim() + '</div>' : '') +
-      '<div><b>貓幣回饋：</b>每位 ' + c.points + ' 點（匯款確認後發放）</div>';
+      '<div><b>貓幣回饋：</b>每位大人 ' + c.points + ' 點（匯款確認後發放）</div>';
     renderFiftyCoinBox();
     renderFiftyPay();
     document.getElementById('fifty-submit-btn').style.display = 'block';
@@ -2123,6 +2083,8 @@
       eventId: FIFTY_EVENT_ID,
       sessions: c.sessions,
       count: c.count,
+      kids: c.kids,
+      smallKids: c.smallKids,
       total: c.total,
       subtotal: c.subtotal,
       early: c.early,
@@ -2181,8 +2143,7 @@
   //  菜名之後拿到菜單再填進 FIFTY_DISHES
   // ══════════════════════════════════════
   const FIFTY_DISHES = {
-    '1207': ['第一道', '第二道', '第三道', '第四道', '第五道'],
-    '1219': ['第一道', '第二道', '第三道', '第四道', '第五道'],
+    '1219': ['洗禮（雞湯與頂級肉片）', '皮籽無浪 金米糕（優等獎）', '風土共鳴（金牌獎）', '夏日繽紛響鈴捲 鳳梨全物語（佳作）', '秘密廚師—無菸板前料理'],
   };
   const STAR_LABELS = { 2: '普通', 3: '不錯', 4: '很棒', 5: '超讚' };
   const svRatings = {};
@@ -2293,11 +2254,12 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('#fifty-survey .stars').forEach(buildStars);
-    // 掃 QR Code 直接開問卷：?survey=1207 或 ?survey=1219（或 #survey）
+    try { renderSurveyDishes(); } catch (e) {}
+    // 掃 QR Code 直接開問卷：?survey=1219（舊的 ?survey=1207 也導到 12/19）（或 #survey）
     const q = new URLSearchParams(location.search).get('survey');
     if (q !== null || location.hash === '#survey') {
       togglePanel('fifty', true);
-      openFiftySurvey(q === '1207' || q === '1219' ? q : '');
+      openFiftySurvey('1219');
     }
   });
 </script>
