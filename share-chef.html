@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>分享到 LINE｜主廚朋友專屬邀請</title>
+<meta name="robots" content="noindex">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f5ead6;font-family:-apple-system,'PingFang TC','Noto Sans TC',sans-serif;color:#3b2a20}
+  .wrap{max-width:480px;margin:0 auto;padding:16px 16px 40px}
+  h1{font-size:20px;color:#7a1424;margin:4px 0 4px;text-align:center}
+  .sub{text-align:center;font-size:14px;color:#6b5646;margin-bottom:14px}
+  .btn{display:block;width:100%;border:0;border-radius:12px;padding:15px 10px;font-size:18px;font-weight:800;text-align:center;text-decoration:none;margin:10px 0;cursor:pointer}
+  .line{background:#06C755;color:#fff}
+  .red{background:#8b1424;color:#fff3dc;border:1.5px solid #d9b26f}
+  .ghost{background:#fff;color:#7a1424;border:1.5px solid #d9b26f;font-size:16px}
+  .poster{display:block;width:100%;border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.15);margin-top:14px}
+  textarea{width:100%;height:150px;border:1px solid #d9b26f;border-radius:10px;padding:10px;font-size:15px;line-height:1.5;background:#fffaf2;color:#3b2a20}
+  .tip{font-size:13.5px;color:#6b5646;line-height:1.6;background:#fffaf2;border-radius:10px;padding:10px 12px;margin-top:12px}
+  .ok{color:#0b7a43;font-weight:700;text-align:center;min-height:20px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>分享到 LINE 社群</h1>
+  <div class="sub">按綠色按鈕 → 選你的社群／群組 → 傳送</div>
+
+  <a id="shareLine" class="btn line" href="#">📤 分享到 LINE（社群・群組・好友）</a>
+  <a class="btn red" href="fifty/chef-poster.jpg?v=1208g" download="主廚邀請卡_好食好事大集合.jpg" target="_blank">🖼️ 打開海報圖（長按可存到相簿）</a>
+  <button id="copy" class="btn ghost">📋 複製文字＋連結</button>
+  <div id="ok" class="ok"></div>
+
+  <div style="font-size:13px;color:#6b5646;margin:4px 0">要傳出去的文字（可以直接改）：</div>
+  <textarea id="msg"></textarea>
+
+  <div class="tip">
+    ・傳出去後，LINE 會自動顯示海報預覽；大家點連結就看到完整邀請卡，再點「點我看優惠」就進報名頁。<br>
+    ・如果分享清單裡找不到社群：先按「打開海報圖」存到相簿，在社群裡傳圖片，再按「複製文字＋連結」貼上。
+  </div>
+
+  <img class="poster" src="fifty/chef-poster.jpg?v=1208g" alt="主廚朋友專屬邀請 海報">
+</div>
+<script>
+  var LINK = 'https://regine843005-debug.github.io/booking-page/chef.html';
+  var DEF = '【主廚朋友專屬邀請・限量3席】\n12/19（六）12:00–15:30｜WAGA 最美餐具\n好食好事大集合：品嚐得獎主廚料理＋秘密主廚，現場媒合頂級好食材、好工具 🍽️\n\n👉 點我看邀請卡與早鳥優惠：\n' + LINK;
+  var KEY = 'chef_share_msg_v1';
+  var ta = document.getElementById('msg');
+  try { ta.value = localStorage.getItem(KEY) || DEF; } catch (e) { ta.value = DEF; }
+  ta.addEventListener('input', function () { try { localStorage.setItem(KEY, ta.value); } catch (e) {} });
+
+  document.getElementById('shareLine').addEventListener('click', function (e) {
+    e.preventDefault();
+    var t = ta.value.indexOf(LINK) === -1 ? ta.value + '\n' + LINK : ta.value;
+    location.href = 'https://line.me/R/share?text=' + encodeURIComponent(t);
+  });
+
+  document.getElementById('copy').addEventListener('click', function () {
+    var t = ta.value, ok = document.getElementById('ok');
+    function done() { ok.textContent = '已複製，到社群裡貼上就可以了 ✅'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(done, function () { ta.select(); document.execCommand('copy'); done(); });
+    } else { ta.select(); document.execCommand('copy'); done(); }
+  });
+</script>
+</body>
+</html>
