@@ -27,6 +27,7 @@
   <div class="sub">按綠色按鈕 → 選你的社群／群組 → 傳送</div>
 
   <a id="shareLine" class="btn line" href="#">📤 分享到 LINE（社群・群組・好友）</a>
+  <a id="shareLine2" class="btn ghost" href="#" style="font-size:14px;padding:10px">上面沒反應？改按這裡</a>
   <a class="btn red" href="fifty/chef-poster.jpg?v=1208g" download="主廚邀請卡_好食好事大集合.jpg" target="_blank">🖼️ 打開海報圖（長按可存到相簿）</a>
   <button id="copy" class="btn ghost">📋 複製文字＋連結</button>
   <div id="ok" class="ok"></div>
@@ -49,11 +50,13 @@
   try { ta.value = localStorage.getItem(KEY) || DEF; } catch (e) { ta.value = DEF; }
   ta.addEventListener('input', function () { try { localStorage.setItem(KEY, ta.value); } catch (e) {} });
 
-  document.getElementById('shareLine').addEventListener('click', function (e) {
-    e.preventDefault();
-    var t = ta.value.indexOf(LINK) === -1 ? ta.value + '\n' + LINK : ta.value;
-    location.href = 'https://line.me/R/share?text=' + encodeURIComponent(t);
-  });
+  function txt(){ return ta.value.indexOf(LINK) === -1 ? ta.value + '\n' + LINK : ta.value; }
+  function setLinks(){
+    var e = encodeURIComponent(txt());
+    document.getElementById('shareLine').href = 'line://msg/text/' + e;
+    document.getElementById('shareLine2').href = 'https://line.me/R/msg/text/?' + e;
+  }
+  setLinks(); ta.addEventListener('input', setLinks);
 
   document.getElementById('copy').addEventListener('click', function () {
     var t = ta.value, ok = document.getElementById('ok');
